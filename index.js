@@ -64,7 +64,7 @@ const methods = [
       )
       await lineTo(x13, y13)
       await lineTo(x23, y23)
-      await pyramid(
+      await awesome(
         step - 1,
         x23, y23,
         x2, y2,
@@ -72,7 +72,7 @@ const methods = [
       )
       await lineTo(x12, y12)
       await lineTo(x13, y13)
-      await pyramid(
+      await awesome(
         step - 1,
         x13, y13,
         x23, y23,
